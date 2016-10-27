@@ -79,9 +79,16 @@ sourcetreeを使う場合は、上に準じたボタンを押していってく�
 
 ### github上での操作
 
-github上で以下のボタンからプルリクエストを作ります。
+github上で以下からプルリクエストを作ります。
 
+Pull request
 
+New pull request
+
+baseブランチ→staging
+compare→　自分が作業したブランチ名
+
+コメントのところに、自分がどんな作業をしたのかを記載してください。
 
 
 
